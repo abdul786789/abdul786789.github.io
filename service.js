@@ -1,4 +1,4 @@
-// ฟังก์ชันตรวจสอบรูป base64 (app.js จะโหลดไฟล์นี้ไปใช้)
+// service.js — ฟังก์ชันตรวจสอบรูป base64 (index.html โหลดไฟล์นี้ แล้ว app.js เรียกใช้ตรงๆ)
 // รับ payload = { base64: "...", name?: "ชื่อไฟล์" }  (ถ้าเป็นรูปเดิมจากประวัติ จะไม่มี name)
 // คืนค่า { safe: boolean, type: string|null, findings: string[] }
 function checkBase64Image(payload) {

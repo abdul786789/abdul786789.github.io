@@ -3,12 +3,6 @@ const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
   (window.matchMedia && matchMedia("(pointer: coarse)").matches && innerWidth < 900);
 document.getElementById(isMobile ? "mobileBox" : "desktopBox").hidden = false;
 
-// ---------- โหลดฟังก์ชันตรวจสอบจาก test.txt ----------
-let checkFn = null;
-const ready = fetch("test.txt").then(r => r.text()).then(code => {
-  checkFn = new Function(code + "\nreturn checkBase64Image;")();
-}).catch(() => showResult({ safe: false, findings: ["โหลด test.txt ไม่ได้ (ต้องเปิดผ่าน web server / GitHub Pages ไม่ใช่ file://)"] }));
-
 // ---------- IndexedDB เก็บรูปที่ผ่านแล้ว ----------
 const dbp = new Promise((res, rej) => {
   const rq = indexedDB.open("imgcheck", 1);
@@ -36,9 +30,8 @@ function fileToDataURL(file) {
     fr.onload = () => res(fr.result); fr.onerror = rej; fr.readAsDataURL(file); });
 }
 async function run(payload, fromHistory) {
-  await ready; if (!checkFn) return;
   $("preview").src = payload.base64; $("preview").hidden = false;
-  const r = checkFn(payload);
+  const r = checkBase64Image(payload); // จาก service.js
   showResult(r, fromHistory ? "ตรวจซ้ำ: ส่งเฉพาะ base64 (ไม่มีชื่อไฟล์)" : "ส่ง base64 + ชื่อไฟล์: " + payload.name);
   if (r.safe && !fromHistory) {
     const all = await allPassed();
