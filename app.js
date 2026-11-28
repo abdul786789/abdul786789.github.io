@@ -40,8 +40,8 @@ async function run(payload, fromHistory) {
   }
 }
 async function onFile(file) {
-  if (!file) return;
-  run({ name: file.name, base64: await fileToDataURL(file), strictExt: !isMobile }, false);
+  if (!file || !file.type.startsWith("image/")) return showResult({ safe: false, findings: ["ไม่ใช่ไฟล์รูป"] });
+  run({ name: file.name, base64: await fileToDataURL(file) }, false);
 }
 async function renderHistory() {
   const all = (await allPassed()).reverse(), box = $("history");
