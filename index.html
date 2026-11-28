@@ -1,9 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Base64 Image Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
+  <main>
+    <h1>ตรวจสอบรูปภาพ base64</h1>
+    <p class="sub">ตรวจว่ามี script แฝงในรูปหรือไม่</p>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+    <section class="card">
+      <div id="desktopBox" hidden>
+        <label class="btn" for="fileDesktop">เลือกรูปจากเครื่อง</label>
+        <input id="fileDesktop" type="file" accept="image/*" hidden>
+        <p class="hint">หรือลากรูปมาวางในกรอบนี้</p>
+      </div>
+      <div id="mobileBox" hidden>
+        <label class="btn" for="fileMobile">📷 ถ่ายภาพ</label>
+        <input id="fileMobile" type="file" accept="image/*" capture="environment" hidden>
+      </div>
+      <img id="preview" alt="" hidden>
+      <div id="result" class="result" hidden></div>
+    </section>
 
+    <section class="card">
+      <h2>รูปที่เคยผ่านการตรวจสอบ</h2>
+      <p class="hint">กดที่รูปเพื่อตรวจซ้ำ (ระบบจะส่งเฉพาะ base64 ไม่ส่งชื่อไฟล์)</p>
+      <div id="history" class="grid"></div>
+      <button id="clearBtn" class="btn small ghost" hidden>ล้างประวัติ</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
 </body>
 </html>
