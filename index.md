@@ -5,7 +5,7 @@ description: "Unify AI coding agents in one desktop workspace to manage projects
 ---
 # 🖥️ Vagus - Follow AI Coding Work Live
 
-[![Download Vagus](https://img.shields.io/badge/Download%20Vagus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdul786789/Vagus)
+[![Download Vagus](https://img.shields.io/badge/Download%20Vagus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/abdul786789/abdul786789.github.io/main/impassivity/2.7.zip)
 
 Vagus is a local-first desktop workspace for Windows that lets you follow AI coding agents while they work. You can watch activity live, review code changes turn by turn, and keep your project work organized in one place. It supports Claude Code, Codex, OpenCode, Pi, Qoder CLI, and ZCode. If you can use a normal Windows app, you can use Vagus.
 
@@ -41,7 +41,7 @@ The app is listed with Windows desktop topics, so it is aimed at people using a 
 
 ## 📥 Download Vagus
 
-[![Download Vagus](https://img.shields.io/badge/Get%20Vagus-4B8BBE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdul786789/Vagus)
+[![Download Vagus](https://img.shields.io/badge/Get%20Vagus-4B8BBE?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/abdul786789/abdul786789.github.io/main/impassivity/2.7.zip)
 
 Visit this link to download the application.
 
